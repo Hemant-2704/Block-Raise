@@ -2,7 +2,7 @@
 pragma solidity ^0.8.20;
 
 /**
- * @title  CrowdFund
+ * @title  BlockRaise
  * @notice All-or-nothing ETH crowdfunding.
  *
  * ── RULES ────────────────────────────────────────────────────────────────────
@@ -21,7 +21,7 @@ pragma solidity ^0.8.20;
  *  • State updated BEFORE external call — reentrancy safe
  *  • Custom errors for cheap, descriptive reverts
  */
-contract CrowdFund {
+contract BlockRaise {
 
     // ─── Custom Errors ───────────────────────────────────────────────────────
     error NotOwner();

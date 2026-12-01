@@ -1,0 +1,17 @@
+{
+  "name": "block-raise-contracts",
+  "version": "1.0.0",
+  "description": "Block Raise Solidity smart contract and Hardhat toolchain",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.cjs --network localhost"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.18"
+  }
+}
